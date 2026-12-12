@@ -1,0 +1,155 @@
+# Day 2 - C++----->
+Problems of C++
+---------------------------------------------------------------------------------
+#Problem 1 – Square of a Number
+Take one number from the user and calculate its square.
+Formula: \(Square = n \times n\)
+
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    int a;
+    cout << "Enter No.=";
+    cin >> a;
+    int Square = a * a;
+    cout << "Square of NO.=" << Square;
+
+    return 0;
+
+}
+output-
+Enter No.=2
+Square of NO.=4
+----------------------------------------------------------------------------------
+
+#Problem 2 – Simple Interest
+Take Principal, Rate and Time from the user.
+Formula: SI=P*R*T/100
+
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    int P;
+    cout << "Principal value=";
+    cin >> P;
+
+    int R;
+    cout << "Rate value=";
+    cin >> R;
+
+    int T;
+    cout << "Time=";
+    cin >> T;
+
+    int SI = P*R*T/100;
+    cout << "Simple Intrest =" << SI;
+
+    return 0;
+}
+output-
+Principal value=20
+Rate value=30
+Time=5
+Simple Intrest =30
+----------------------------------------------------------------------------------------------
+
+#Problem 3 – Area of Circle
+Take radius from the user and calculate the area.
+Formula: Area=3.14*r*r
+
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    int r;
+    cout << "Enter radius of Circle=";
+    cin >> r;
+
+    double Area =3.14*r*r;
+    cout << "Area of circle=" << Area;
+    
+    return 0;
+}
+output-
+Enter radius of Circle=3
+Area of circle=28.26
+-----------------------------------------------------------------------------------------------------------------
+
+Problem 4 – Swap Two Numbers
+Take two numbers and exchange their values using a third variable.
+
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    int a , b;
+    cout << "Enter first NO.=";
+    cin >> a;
+    cout << "Enter second No.=";
+    cin>> b;
+    
+    int temp;
+    temp = a;
+    a = b;
+    b = temp;
+    cout << "A =" << a << endl;
+    cout << "B =" << b << endl;
+
+    return 0;
+
+}
+output-
+Enter first NO.=1       
+Enter second No.=2
+A =2
+B =1
+----------------------------------------------------------------------------------------------------------
+
+Problem 5 – Total and Average Marks
+Take marks of five subjects.
+
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    int Maths;
+    int Sci;
+    int Hindi;
+    int Marathi;
+    int History;
+
+    cout << "Enter marks of Maths=";
+    cin >> Maths;
+    cout << "Enter marks of Science=";
+    cin >> Sci;
+    cout << "Enter marks of Hindi=";
+    cin >> Hindi;
+    cout << "Enter marks of Marathi=";
+    cin >> Marathi;
+    cout << "Enter the marks of History=";
+    cin >> History;
+
+    int Total = Maths + Sci + Hindi + Marathi + History;
+    cout << "Total Marks=" << Total << endl;
+
+    double Average= Total/5.0;
+    cout << "Avrage=" << Average << endl;
+
+    return 0;
+}
+output-
+Enter marks of Maths=80
+Enter marks of Science=80
+Enter marks of Hindi=80
+Enter marks of Marathi=80
+Enter the marks of History=80
+Total Marks=400Avrage=80
+--------------------------------------------------------------------------------------------------------
+
