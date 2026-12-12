@@ -1,6 +1,74 @@
-# Day 1 - C++ Basics
+# Day 1 - C++ Basics----->
 
-My first three C++ programs:
-1. Introduction
+My first three Problems of C++ programs😁:
+-------------------------------------------------------------------------------------------
+1. Problem 1 – Print Your Introduction
+  #include <iostream>
+using namespace std;
+
+int main()
+{
+    cout << "My name is Rudraksh." << endl;
+    cout << "I am learning C++." << endl;
+    cout << "I want to became softwear developer." << endl;
+
+    return 0;
+
+}
+output-
+My name is Rudraksh.
+I am learning C++.
+I want to became softwear developer.
+  
+--------------------------------------------------------------------------------------------
 2. Student Information
+  #include <iostream>
+using namespace std;
+#include <string>
+
+int main()
+{
+    string name="Rudraksh";
+    int age=20;
+    string Branch="computer engineering";
+    string collage="PVGcoe Nashik";
+
+    cout << "Name is:" << name << endl;
+    cout << "Age of Student is:" << age << endl;
+    cout << "Branch is:" << Branch << endl;
+    cout << "Collage of Student is:" << collage << endl;
+
+    return 0;
+
+}
+output-
+Name is:Rudraksh
+Age of Student is:20
+Branch is:computer engineering
+Collage of Student is:PVGcoe Nashik
+
+----------------------------------------------------------------------------------------------
 3. Addition of Two Numbers
+  #include <iostream>
+using namespace std;
+
+int main()
+{
+    int a , b;
+
+    cout << "Enter first No.=";
+    cin >> a;
+
+    cout << "Enter Second No.=";
+    cin >> b;
+
+    int sum = a + b;
+    cout << "sum =" << sum;
+    return 0;
+}
+output-
+Enter first No.= 15
+Enter Second No.= 25
+
+Sum = 40
+-----------------------------------------------------------------------------------------------
