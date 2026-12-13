@@ -1,0 +1,161 @@
+#Day-2 C++ Problems-->
+--------------------------------------------------------------------------------------------------------------
+Problem 1 – Even or Odd
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    int a;
+    cout << "Enter the No.=";
+    cin >> a;
+
+    if (a%2==0)
+    {
+        cout << "Number is even";
+    }
+    else
+    {
+        cout << "Number is odd";
+    }
+    return 0;
+}
+output-
+Enter the No.=2
+Number is even
+
+Enter the No.=3
+Number is odd
+
+-------------------------------------------------------------------------------------------------------------
+Problem 2 – Positive or Negative
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    int a;
+    cout << "Enter the No.=";
+    cin >> a;
+
+    if ( a > 0)
+    {
+        cout << "Number is Positive";
+    }
+    else if ( a < 0)
+    {
+        cout << "Number is Nagative";
+    }
+    else
+    {
+        cout << "Number is zero";
+    }
+    
+    return 0;
+}
+output-
+Enter the No.=2
+Number is Positive
+
+Enter the No.=-3
+Number is Nagative
+
+Enter the No.=0
+Number is zero
+
+--------------------------------------------------------------------------------------------------------------
+Problem 3 – Largest of Two Numbers
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    int a;
+    int b;
+    
+    cout << "Enter First No.=";
+    cin >> a;
+    cout << "Enter Second No.=";
+    cin >> b;
+
+    if ( a > b)
+    {
+        cout << "Largest No.=" << a;
+    }
+    else
+    {
+        cout << "Largest No.=" << b;
+    }
+    return 0;
+}
+output-
+Enter First No.=40
+Enter Second No.=30
+Largest No.=40
+
+----------------------------------------------------------------------------------------------------------------
+Problem 4 – Pass or Fail
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    int marks;
+    cout << "Enter the Marks=";
+    cin >> marks;
+
+    if ( marks >= 40)
+    {
+        cout << "Pass";
+    }
+    else
+    {
+        cout << "Fail";
+    }
+    return 0;
+}
+output-
+Enter the Marks=41
+Pass
+
+Enter the Marks=39
+Fail
+
+-------------------------------------------------------------------------------------------------------------
+Problem 5 – Largest of Three Numbers
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    int a;
+    int b;
+    int c;
+    
+    cout << "Enter First No.=";
+    cin >> a;
+
+    cout << "Enter Second No.=";
+    cin >> b;
+
+    cout << "Enter Third No.=";
+    cin >> c;
+
+    if ( a >= b && a >= c ){
+        cout << "Largest No.=" << a;
+    }
+    else if ( b >= a && b >= c){
+        cout << "Largest No.=" << b;
+    }
+    else{
+        cout << "Largest No.=" << c;
+    }
+    return 0;
+}
+output-
+Enter First No.=2
+Enter Second No.=3
+Enter Third No.=4
+Largest No.=4
+
+-------------------------------------------------------------------------------------------------------------
