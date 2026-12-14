@@ -1,0 +1,226 @@
+#Day-4 of C++ Problems-
+------------------------------------------------------------------------------------------------------------------
+Problem 1 – Simple Calculator
+Take two numbers and an operator (+, -, *, /) from the user. Use switch to perform the calculation.
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    int a;
+    int b;
+    char operation;
+    cout << "Enter First number=";
+    cin >> a;
+    cout << "Enter Second number=";
+    cin >> b;
+
+    cout << "Enter calculation(+,-,*,/)=";
+    cin >> operation;
+
+    switch (operation)
+    {
+        case '+':
+            cout << "Addition=" << a + b;
+            break;
+        
+        case '-':
+            cout << "Substraction=" << a - b;
+            break;
+
+        case '*':
+            cout << "Multiplication=" << a * b;
+            break;
+
+        case '/':
+            if (b!=0)
+                cout << "Division=" << (double)a/b;
+            else
+                cout << "Not divisible by 0";
+                break;
+        default:
+            cout << "invalide operation";
+    }
+    return 0;
+
+}
+-----------------------------------------------------------------------------------------------------------------
+Problem 2 – Weekday
+Enter a number from 1 to 7 and print the corresponding weekday.
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    int day;
+    cout << "Enter the number od day=";
+    cin >> day;
+
+    switch (day)
+    {
+        case 1:
+            cout << "Mon";
+            break;
+
+        case 2:
+            cout << "Tus";
+            break;
+        
+        case 3:
+            cout << "Wed";
+            break;
+        
+        case 4:
+            cout << "Thur";
+            break;
+        
+        case 5:
+            cout << "Fri";
+            break;
+        
+        case 6:
+            cout << "Sat";
+            break;
+        
+        case 7:
+            cout << "Sun";
+            break;
+
+        default:
+            cout << "Invalide number of day";
+    }
+    return 0;
+}
+-----------------------------------------------------------------------------------------------------------------
+
+Problem 3 – Vowel or Consonant
+Enter one alphabet character and use switch to check whether it is a vowel or consonant.
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    char letter;
+    cout << "enter the alphabet=";
+    cin >> letter;
+
+    switch (letter)
+    {
+    case 'a':
+    case 'e':
+    case 'i':
+    case 'o':
+    case 'u':
+    case 'A':
+    case 'E':
+    case 'I':
+    case 'O':
+    case 'U':
+        cout << "Letter is Vowel";
+        break;
+    
+        default:
+            cout << "Letter is consonate";
+    }
+    return 0;
+}
+----------------------------------------------------------------------------------------------------------------
+Problem 4 – Month Name
+Enter a number from 1 to 12 and print the month name.
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    int num;
+    cout << "Enter the number of mounth=";
+    cin >> num;
+
+    switch (num)
+    {
+        case 1:
+            cout << "January";
+            break;
+        case 2:
+            cout << "Feb";
+            break;
+        case 3:
+            cout << "Mar";
+            break;
+        case 4:
+            cout << "Apr";
+            break;
+        case 5:
+            cout << "May";
+            break;
+        case 6:
+            cout << "Jun";
+            break;
+        case 7:
+            cout << "july";
+            break;
+        case 8:
+            cout << "Aug";
+            break;
+        case 9:
+            cout << "Sep";
+            break;
+        case 10:
+            cout << "Oct";
+            break;
+        case 11:
+            cout << "Nov";
+            break;
+        case 12:
+            cout << "Dec";
+            break;
+        default:
+            cout << "Invalid number of Mounth";
+    }
+    return 0;
+}
+-----------------------------------------------------------------------------------------------------------------
+Problem 5 – Area Calculator
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    int choice;
+    double side,lenght,breadth,radius;
+    cout << "1.Area of Rectangle" << endl;
+    cout << "2.Area of Square" << endl;
+    cout << "3.Area of circle" << endl;
+
+    cout << "Enter your Choice=";
+    cin >> choice;
+
+    switch (choice)
+    {
+        case 1:
+            cout << "Enter Lenght=";
+            cin >> lenght;
+
+            cout << "Enter breadth";
+            cin >> breadth;
+
+            cout << "Area=" << lenght * breadth;
+            break;
+        case 2:
+            cout << "Enter Side=";
+            cin >> side;
+
+            cout << "Area=" << side * side;
+            break;
+        case 3:
+            cout << "Enter Radius=";
+            cin >> radius;
+
+            cout << "Area=" << 3.14 * radius *radius;
+            break;
+        default:
+            cout << "Invalid Choice";
+    }
+    return 0;
+}
+---------------------------------------------------------------------------------------------------------------
