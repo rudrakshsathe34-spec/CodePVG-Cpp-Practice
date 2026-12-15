@@ -1,0 +1,106 @@
+#Day-5 of c++ Problems-
+----------------------------------------------------------------------------------------------------------------------
+Problem 1 – Print numbers 1 to 10
+Use a for loop to print numbers from 1 to 10.
+
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    for( int i=0;i<=10;i++)
+    {
+        cout << i << endl;
+    }
+    return 0;
+}
+---------------------------------------------------------------------------------------------------------------------
+Problem 2 – Even numbers
+Print all even numbers from 1 to 20.
+
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    for(int i=0;i<=20;i++)
+    {
+        if(i%2==0)
+        {
+            cout << i << endl;
+        }
+    }
+    return 0;
+}
+---------------------------------------------------------------------------------------------------------------------
+
+Problem 3 – Multiplication table
+Take a number from the user and print its multiplication table up to 10.
+
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    int n;
+    cout << "Enter num=";
+    cin >> n;
+
+    for(int i=1;i<=10;i++)
+    {
+        cout << n << "X" << i << "=" << n*i << endl;
+    }
+    return 0;
+}
+----------------------------------------------------------------------------------------------------------------------
+
+Problem 4 – Sum of numbers
+Take a number n from the user and calculate the sum from 1 to n.
+
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    int n;
+    int sum=0;
+    cout << "Enter num=";
+    cin >> n;
+
+    for(int i=1;i<=n;i++)
+    {
+        sum = sum + i;
+    }
+    cout << "sum=" << sum;
+    return 0;
+}
+---------------------------------------------------------------------------------------------------------------------
+
+Problem 5 – Factorial
+Take a number from the user and calculate its factorial.
+
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    int n;
+    int fact=1;
+    cout << "Enter num=";
+    cin >> n;
+
+    if(n<0)
+    {
+        cout << "Factorial cannot define for negative number";
+    }
+    else
+    {
+        for(int i = 1; i<=n; i++)
+        {
+            fact=fact*i;
+        }
+        cout << "Factorial=" << fact;
+    }
+    return 0;
+}
+-------------------------------------------------------------------------------------------------------------------
